@@ -1,0 +1,5 @@
+Welcome to the audiobook converter MVP. This is a simple demonstration of converting text to speech. The system can take any English paragraph and transform it into an audio file that you can listen to.
+
+This MVP focuses on simplicity and getting the core functionality working first. In future versions, we can add support for multiple languages, different voices, chapter detection, and ebook format parsing.
+
+For now, enjoy this simple text-to-speech conversion that proves the concept works. The possibilities are endless once the foundation is in place.
